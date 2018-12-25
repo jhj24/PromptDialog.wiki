@@ -2,32 +2,32 @@
 |---|--- 
 setDialogBottomSeparate(isSeparate: Boolean)|按钮是否与内容分离
 setBackgroundResource(resource: Int)|dialog背景
-setTitle(title: String)|提示标题
-setTitleColor(titleColor: Int) 
-setTitleSize(titleSize: Float)
-setTitleGravity(titleGravity: Int)
-setMessage(message: String)
-setMessageColor(messageColor: Int)
-setMessageSize(messageSize: Float)
-setMessageGravity(messageGravity: Int)
-setDataList(items: ArrayList<String>)
-setDataList(items: ArrayList<String>, textColor: Int)
-setSelectedDataList(items: ArrayList<String>)
-setSelectedItem(list: ArrayList<Int>)
-setSelectedItemMax(@IntRange(from = 0) maxNum: Int)
-setSelectedItemMin(@IntRange(from = 0) minNum: Int)
-setItemImageSelected(@DrawableRes imageRes: Int)
-setItemImageUnSelected(@DrawableRes imageRes: Int)
-setListSelectedListener(listener: OnItemSelectedListener)
-setListSelectedListener(text: String?, listener: OnItemSelectedListener)
-setListSelectedListener(text: String?, textColor: Int, listener: OnItemSelectedListener) 
-setItemClickedListener(listener: OnItemClickListener)
-setCustomLayoutRes(@LayoutRes resource: Int)
-setCustomLayoutRes(@LayoutRes resource: Int, listener: OnCustomListener)
-setButtonTextSize(size: Float)
-setSubmitListener(listener: OnButtonClickedListener)
-setSubmitListener(text: String?, listener: OnButtonClickedListener)
-setSubmitListener(text: String?, textColor: Int, listener: OnButtonClickedListener)
-setCancelListener(listener: OnButtonClickedListener)
-setCancelListener(text: String?, listener: OnButtonClickedListener)
-setCancelListener(text: String?, textColor: Int, listener: OnButtonClickedListener)
+setTitle(title: String)|标题
+setTitleColor(titleColor: Int)|标题字体颜色 
+setTitleSize(titleSize: Float)|标题字体大小
+setTitleGravity(titleGravity: Int)|标题Gravity
+setMessage(message: String)|Message
+setMessageColor(messageColor: Int)|Message字体颜色
+setMessageSize(messageSize: Float)|Message字体大小
+setMessageGravity(messageGravity: Int)|Message位置
+setDataList(items: ArrayList<String>)|单选DataList
+setDataList(items: ArrayList<String>, textColor: Int)|单选DataList，可设置颜色
+setSelectedDataList(items: ArrayList<String>)|多选DataList
+setSelectedItem(list: ArrayList<Int>)|设置多选选中的Item
+setSelectedItemMax(@IntRange(from = 0) maxNum: Int)|多选最多选择个数
+setSelectedItemMin(@IntRange(from = 0) minNum: Int)|多选最少选中个数
+setItemImageSelected(@DrawableRes imageRes: Int)|多选选中的背景
+setItemImageUnSelected(@DrawableRes imageRes: Int)|多选未选中的背景
+setListSelectedListener(listener: OnItemSelectedListener)|多选确定回调
+setListSelectedListener(text: String?, listener: OnItemSelectedListener)|多选确定回调
+setListSelectedListener(text: String?, textColor: Int, listener: OnItemSelectedListener) |多选确定回调
+setItemClickedListener(listener: OnItemClickListener)|单选点击事件
+setCustomLayoutRes(@LayoutRes resource: Int)|自定义View
+setCustomLayoutRes(@LayoutRes resource: Int, listener: OnCustomListener)|自定义View
+setButtonTextSize(size: Float)|确认取消字体大小
+setSubmitListener(listener: OnButtonClickedListener)|确定回调
+setSubmitListener(text: String?, listener: OnButtonClickedListener)|确定回调
+setSubmitListener(text: String?, textColor: Int, listener: OnButtonClickedListener)|确定回调
+setCancelListener(listener: OnButtonClickedListener)|取消回调
+setCancelListener(text: String?, listener: OnButtonClickedListener)|取消回调
+setCancelListener(text: String?, textColor: Int, listener: OnButtonClickedListener)|取消回调
