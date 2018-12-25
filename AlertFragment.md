@@ -1,7 +1,9 @@
-setDialogBottomSeparate(isSeparate: Boolean)
-setBackgroundResource(resource: Int)
-setTitle(title: String)
-setTitleColor(titleColor: Int)
+|方法|属性
+|---|--- 
+setDialogBottomSeparate(isSeparate: Boolean)|按钮是否与内容分离
+setBackgroundResource(resource: Int)|dialog背景
+setTitle(title: String)|提示标题
+setTitleColor(titleColor: Int) 
 setTitleSize(titleSize: Float)
 setTitleGravity(titleGravity: Int)
 setMessage(message: String)
