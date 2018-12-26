@@ -4,18 +4,40 @@
     <td>方法</td>
     <td>属性</td>
   </tr>
- <tr>
-    <td rowspan="3">标题</td>
+  <tr>
+    <td rowspan="4">标题</td>
     <td>setTitle(title: String)</td>
     <td>文字</td>
   </tr>
   <tr>
-    <td></td>
     <td>setTitleColor(titleColor: Int)</td>
     <td>颜色</td>
   </tr>
-
-</tr>
+  <tr>
+    <td>setTitleSize(titleSize: Float)</td>
+    <td>大小</td>
+  </tr>
+  <tr>
+    <td>setTitleGravity(titleGravity: Int)</td>
+    <td>Gravity</td>
+  </tr>
+  <tr>
+    <td rowspan="4">标题</td>
+    <td>setMessage(message: String)</td>
+    <td>文字</td>
+  </tr>
+  <tr>
+    <td>setMessageColor(messageColor: Int)</td>
+    <td>颜色</td>
+  </tr>
+  <tr>
+    <td>setMessageSize(messageSize: Float)</td>
+    <td>大小</td>
+  </tr>
+  <tr>
+    <td>setMessageGravity(messageGravity: Int)</td>
+    <td>Gravity</td>
+  </tr>
 
 </table>
 
@@ -24,14 +46,7 @@
 |---|--- 
 setDialogBottomSeparate(isSeparate: Boolean)|按钮是否与内容分离
 setBackgroundResource(resource: Int)|dialog背景
-setTitle(title: String)|标题
-setTitleColor(titleColor: Int)|标题字体颜色 
-setTitleSize(titleSize: Float)|标题字体大小
-setTitleGravity(titleGravity: Int)|标题Gravity
-setMessage(message: String)|Message
-setMessageColor(messageColor: Int)|Message字体颜色
-setMessageSize(messageSize: Float)|Message字体大小
-setMessageGravity(messageGravity: Int)|Message位置
+
 setDataList(items: ArrayList<String>)|单选DataList
 setDataList(items: ArrayList<String>, textColor: Int)|单选DataList，可设置颜色
 setSelectedDataList(items: ArrayList<String>)|多选DataList
