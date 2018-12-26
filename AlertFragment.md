@@ -38,7 +38,6 @@
     <td>setMessageGravity(messageGravity: Int)</td>
     <td>Gravity</td>
   </tr>
-
   <tr>
     <td rowspan="3">单选List</td>
     <td>setDataList(items: ArrayList<String>)</td>
@@ -88,22 +87,46 @@
   <tr>
     <td>setListSelectedListener(text: String?, textColor: Int, listener: OnItemSelectedListener)</td>
   </tr>
+  <tr>
+    <td rowspan="2">自定义View</td>
+    <td>setCustomLayoutRes(@LayoutRes resource: Int)</td>
+    <td rowspan="2">自定义View</td>
+  </tr>
+  <tr>
+    <td>setCustomLayoutRes(@LayoutRes resource: Int, listener: OnCustomListener)</td>
+  </tr>
+  <tr>
+    <td rowspan="8">按钮</td>
+    <td>setSubmitListener(listener: OnButtonClickedListener)</td>
+    <td rowspan="3">确定回调</td>
+  </tr>
+  <tr>
+    <td>setSubmitListener(text: String?, listener: OnButtonClickedListener)</td>
+  </tr>
+  <tr>
+    <td>setSubmitListener(text: String?, textColor: Int, listener: OnButtonClickedListener)</td>
+  </tr>
+  <tr>
+    <td>setCancelListener(listener: OnButtonClickedListener)</td>
+    <td rowspan="3">取消回调</td>
+  </tr>
+  <tr>
+    <td>setCancelListener(text: String?, listener: OnButtonClickedListener)</td>
+  </tr>
+  <tr>
+    <td>setCancelListener(text: String?, textColor: Int, listener: OnButtonClickedListener)</td>
+  </tr>
+  <tr>
+    <td>setButtonTextSize(size: Float)</td>
+    <td>字体大小</td>
+  </tr>
+  <tr>
+    <td>setDialogBottomSeparate(isSeparate: Boolean)</td>
+    <td>按钮是否与内容分离</td>
+  </tr>
+  <tr>
+    <td>背景</td>
+    <td>setBackgroundResource(resource: Int)</td>
+    <td>dialog背景</td>
+  </tr>
 </table>
-
-
-|方法|属性
-|---|--- 
-setDialogBottomSeparate(isSeparate: Boolean)|按钮是否与内容分离
-setBackgroundResource(resource: Int)|dialog背景
-
-
-
-setCustomLayoutRes(@LayoutRes resource: Int)|自定义View
-setCustomLayoutRes(@LayoutRes resource: Int, listener: OnCustomListener)|自定义View
-setButtonTextSize(size: Float)|确认取消字体大小
-setSubmitListener(listener: OnButtonClickedListener)|确定回调
-setSubmitListener(text: String?, listener: OnButtonClickedListener)|确定回调
-setSubmitListener(text: String?, textColor: Int, listener: OnButtonClickedListener)|确定回调
-setCancelListener(listener: OnButtonClickedListener)|取消回调
-setCancelListener(text: String?, listener: OnButtonClickedListener)|取消回调
-setCancelListener(text: String?, textColor: Int, listener: OnButtonClickedListener)|取消回调
