@@ -46,17 +46,56 @@
     <td>setCancelListener(listener: OnOptionsSelectedListener)</td>
     <td>取消回调</td>
   </tr>
-<tr>
-    <td rowspan="3">样式</td>
-    <td>setLoadingStyle(style: LoadingStyle)</td>
-    <td>新旧样式</td>
+  <tr>
+    <td rowspan="9">数据源</td>
+    <td>setPicker(optionsItems: ArrayList<T>)</td>
+    <td rowspan="3">非关联数据源</td>
   </tr>
   <tr>
-    <td>setDialogBlack(isBlackStyle: Boolean)</td>
-    <td>是否是黑色风格</td>
+    <td>setPicker(options1Items: ArrayList<T>, options2Items: ArrayList<T>?)</td>
   </tr>
   <tr>
-    <td>setBackgroundResource(resource: Int)</td>
-    <td>设置背景</td>
+    <td>setPicker(options1Items: ArrayList<T>, options2Items: ArrayList<T>?, options3Items: ArrayList<T>?)</td>
+  </tr>
+  <tr>
+    <td>setLinkedPicker(optionsItems: ArrayList<T>)</td>
+    <td rowspan="3">关联数据源</td>
+  </tr>
+  <tr>
+    <td>setLinkedPicker(options1Items: ArrayList<T>, options2Items: ArrayList<ArrayList<T>>?)</td>
+  </tr>
+  <tr>
+    <td>setLinkedPicker(options1Items: ArrayList<T>, options2Items: ArrayList<ArrayList<T>>?, options3Items: ArrayList<ArrayList<ArrayList<T>>>?)</td>
+  </tr>
+  <tr>
+    <td>setSelectOptions(option1: Int)</td>
+    <td rowspan="3">设置选中的Position</td>
+  </tr>
+  <tr>
+    <td>setSelectOptions(option1: Int, option2: Int)</td>
+  </tr>
+  <tr>
+    <td>setSelectOptions(option1: Int, option2: Int, option3: Int)</td>
   </tr>
 </table>
+
+
+setTopBarBackgroundResource(resource: Int)
+setOptionsBackgroundResource(resource: Int)
+setOptionsTextSize(size: Float)
+setOnlyCenterLabel(centerLabel: Boolean)
+setDividerColor(color: Int)
+setTextColorOut(color: Int)
+setTextColorCenter(color: Int)
+setOptionsTextGravity(gravity: Int)
+setDividerType(type: DividerType)
+setShowItemNum(num: Int)
+setLabels(label1: String?, label2: String?, label3: String?)
+setCyclic(cyclic: Boolean)
+setTextXOffset(offset: Int)
+setItemsSpacingRatio(@FloatRange(from = 1.0, to = 2.0) spacingRatio: Float)
+setExtraHeight(height: Int)
+
+
+
+
