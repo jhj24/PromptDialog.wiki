@@ -170,7 +170,7 @@
     <td>Color.BLACK</td>
   </tr>
   <tr>
-    <td rowspan="12">OptionsFragment<br/>TimeFragment<br/>共同属性</td>
+    <td rowspan="17">OptionsFragment<br/>TimeFragment<br/>共同属性</td>
     <td>pickerTextSizeTitle</td>
     <td>标题大小</td>
     <td>21f</td>
@@ -191,8 +191,13 @@
     <td>Color.BLACK</td>
   </tr>
   <tr>
-    <td>pickerTextColorButton</td>
-    <td>按钮背景</td>
+    <td>pickerTextColorSubmit</td>
+    <td>确定按钮背景</td>
+    <td>R.drawable.selector_pickerview_btn</td>
+  </tr>
+  <tr>
+    <td>pickerTextColorCancel</td>
+    <td>取消按钮背景</td>
     <td>R.drawable.selector_pickerview_btn</td>
   </tr>
   <tr>
