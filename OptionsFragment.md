@@ -78,7 +78,7 @@
     <td>setSelectOptions(option1: Int, option2: Int, option3: Int)</td>
   </tr>
   <tr>
-    <td rowspan="14">滚轮</td>
+    <td rowspan="13">滚轮</td>
     <td>setTextColorCenter(color: Int)</td>
     <td>分割线之间的文字的颜色</td>
   </tr>
@@ -120,15 +120,11 @@
   </tr>
   <tr>
     <td>setTextXOffset(offset: Int)</td>
-    <td>分割线颜色</td>
-  </tr>
-  <tr>
-    <td>setTextXOffset(offset: Int)</td>
     <td>设置x轴偏移量</td>
   </tr>
   <tr>
     <td>setItemsSpacingRatio(@FloatRange(from = 1.0, to = 2.0) spacingRatio: Float)</td>
-    <td>设置间距倍数</td>
+    <td>设置条目间距倍数</td>
   </tr>
   <tr>
     <td>setExtraHeight(height: Int)</td>
