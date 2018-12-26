@@ -86,51 +86,179 @@
     <td>Dialog背景</td>
     <td>R.drawable.bg_dialog_corner</td>
   </tr>
+  <tr>
+    <td rowspan="11">LoadingFragment<br/>PercentFragment<br/>共同属性</td>
+    <td>textSizeMessage</td>
+    <td>提示文字大小</td>
+    <td>15f</td>
+  </tr>
+  <tr>
+    <td>circleWidth</td>
+    <td>圆环宽度</td>
+    <td>6f</td>
+  </tr>
+  <tr>
+    <td>circleRadius</td>
+    <td>圆环半径</td>
+    <td>75</td>
+  </tr>
+  <tr>
+    <td>blackStyleTextColor</td>
+    <td>黑色风格提示颜色</td>
+    <td>Color.WHITE</td>
+  </tr>
+  <tr>
+    <td>blackStyleCircleColor</td>
+    <td>黑色风格圆环颜色</td>
+    <td>Color.WHITE</td>
+  </tr>
+  <tr>
+    <td>blackStyleCircleBottomColor</td>
+    <td>黑色风格底部圆环颜色</td>
+    <td> Color.GRAY</td>
+  </tr>
+  <tr>
+    <td>blackStyleBackground</td>
+    <td>黑色风格Dialog背景色</td>
+    <td>R.drawable.bg_progress_black_dialog</td>
+  </tr>
+<tr>
+    <td>whiteStyleTextColor</td>
+    <td>白色风格提示颜色</td>
+    <td>Color.BLACK</td>
+  </tr>
+  <tr>
+    <td>whiteStyleCircleColor</td>
+    <td>白色风格圆环颜色</td>
+    <td>Color.BLACK</td>
+  </tr>
+  <tr>
+    <td>whiteStyleCircleBottomColor</td>
+    <td>白色风格底部圆环颜色</td>
+    <td> Color.LTGRAY</td>
+  </tr>
+  <tr>
+    <td>whiteStyleBackground</td>
+    <td>白色风格Dialog背景色</td>
+    <td>R.drawable.bg_progress_white_dialog</td>
+  </tr>
+  <tr>
+    <td>LoadingFragment</td>
+    <td>loadingStyle</td>
+    <td>Loading风格</td>
+    <td>LoadingStyle.OLD_STYLE</td>
+  </tr>
+  <tr>
+    <td rowspan="4">PercentFragment</td>
+    <td>scaleSize</td>
+    <td>百分比字体大小</td>
+    <td>12f</td>
+  </tr>
+  <tr>
+    <td>maxProgress</td>
+    <td>百分比最大值</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td>blackStyleScaleColor</td>
+    <td>黑色风格百分比字体颜色</td>
+    <td>Color.WHITE</td>
+  </tr>
+  <tr>
+    <td>whiteStyleScaleColor</td>
+    <td>白色风格百分比字体颜色</td>
+    <td>Color.BLACK</td>
+  </tr>
+  <tr>
+    <td rowspan="12">OptionsFragment<br/>TimeFragment<br/>共同属性</td>
+    <td>pickerTextSizeTitle</td>
+    <td>标题大小</td>
+    <td>21f</td>
+  </tr>
+  <tr>
+    <td>pickerTextSizeButton</td>
+    <td>按钮大小</td>
+    <td>18f</td>
+  </tr>
+  <tr>
+    <td>pickerTextSizeCenter</td>
+    <td>分割线之间字体大小</td>
+    <td>20f</td>
+  </tr>
+  <tr>
+    <td>pickerTextColorTitle</td>
+    <td>标题大小</td>
+    <td>Color.BLACK</td>
+  </tr>
+  <tr>
+    <td>pickerTextColorButton</td>
+    <td>按钮背景</td>
+    <td>R.drawable.selector_pickerview_btn</td>
+  </tr>
+  <tr>
+    <td>pickerTextColorCenter</td>
+    <td>分割线之间文字颜色</td>
+    <td>0xFF2a2a2a</td>
+  </tr>
+  <tr>
+    <td>pickerTextColorOUT</td>
+    <td>分割线之外文字颜色</td>
+    <td>0xFFa8a8a8</td>
+  </tr>
+  <tr>
+    <td>pickerTopBarBackground</td>
+    <td>标题背景</td>
+    <td>R.color.pickerview_bg_topbar</td>
+  </tr>
+  <tr>
+    <td>pickerOptionsBackground</td>
+    <td>滚轮背景</td>
+    <td>R.drawable.bg_dialog_no_corner</td>
+  </tr>
+  <tr>
+    <td>pickerDividerType</td>
+    <td>分割线类型</td>
+    <td>DividerType.FILL</td>
+  </tr>
+  <tr>
+    <td>pickerDividerColor</td>
+    <td>分割线颜色</td>
+    <td> 0xFFd5d5d5</td>
+  </tr>
+  <tr>
+    <td>pickerItemNum</td>
+    <td>滚轮Item个数</td>
+    <td>9</td>
+  </tr>
+<tr>
+    <td>pickerLineSpacingRatio</td>
+    <td>条目间距倍数</td>
+    <td>1.6</td>
+  </tr>
+<tr>
+    <td>pickerExtraHeight</td>
+    <td>条目额外高度</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>pickerXOffset</td>
+    <td>X轴偏移量</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>pickerOptionsTextGravity</td>
+    <td>Item文字Gravity</td>
+    <td>9</td>
+  </tr>
+  <tr>
+    <td rowspan="2">TimeFragment</td>
+    <td>timeStartCalendar</td>
+    <td>起始时间</td>
+    <td>1999/1/1</td>
+  </tr>
+  <tr>
+    <td>timeEndCalendar</td>
+    <td>结束时间</td>
+    <td>2999/12/30</td>
+  </tr>
 </table>
-
-
-
-
-    //LoadingFragment 和 PercentFragment 共同属性
-    private float textSizeMessage = MESSAGE_TEXT_SIZE;
-    private float circleWidth = CIRCLE_WIDTH;
-    private int circleRadius = CIRCLE_RADIUS;
-    private int blackStyleTextColor = BLACK_STYLE_TEXT_COLOR;
-    private int blackStyleCircleColor = BLACK_STYLE_CIRCLE_COLOR;
-    private int blackStyleCircleBottomColor = BLACK_STYLE_CIRCLE_BOTTOM_COLOR;
-    private int blackStyleBackground = BLACK_STYLE_BACKGROUND;
-    private int whiteStyleTextColor = WHITE_STYLE_TEXT_COLOR;
-    private int whiteStyleCircleColor = WHITE_STYLE_CIRCLE_COLOR;
-    private int whiteStyleCircleBottomColor = WHITE_STYLE_CIRCLE_BOTTOM_COLOR;
-    private int whiteStyleBackground = WHITE_STYLE_BACKGROUND;
-
-    //LoadingFragment
-    private LoadingFragment.LoadingStyle loadingStyle = LOADING_STYLE;
-
-    //PercentFragment
-    private float scaleSize = SCALE_SIZE;
-    private int maxProgress = MAX_PROGRESS;
-    private int blackStyleScaleColor = BLACK_STYLE_SCALE_COLOR;
-    private int whiteStyleScaleColor = WHITE_STYLE_SCALE_COLOR;
-
-
-    //OptionsFragment 和 TimeFragment 共同属性
-    private float pickerTextSizeTitle = PICKER_TEXT_SIZE_TITLE;
-    private float pickerTextSizeButton = PICKER_TEXT_SIZE_BOTTON;
-    private float pickerTextSizeCenter = PICKER_TEXT_SIZE_CENTER;
-    private int pickerTextColorTitle = PICKER_TEXT_COLOR_TITLE;
-    private int pickerTextColorButton = PICKER_TEXT_COLOR_BUTTON;
-    private int pickerTextColorCenter = PICKER_TEXT_COLOR_CENTER;
-    private int pickerTextColorOUT = PICKER_TEXT_COLOR_OUT;
-    private int pickerTopBarBackground = PICKER_TOP_BAR_BACKGROUND;
-    private int pickerOptionsBackground = PICKER_OPTIONS_BACKGROUND;
-    private DividerType pickerDividerType = PICKER_DIVIDER_TYPE;
-    private int pickerDividerColor = PICKER_DIVIDER_COLOR;
-    private int pickerItemNum = PICKER_SHOW_ITEM_NUM;
-    private float pickerLineSpacingRatio = PICKER_LINE_SPACEING_RATIO;
-    private int pickerExtraHeight = PICKER_EXTRA_HEIGHT;
-    private int pickerXOffset = PICKER_X_OFFSET;
-    private int pickerOptionsTextGravity = PICKER_OPTIONS_TEXT_GRAVITY;
-
-    private Calendar timeStartCalendar;
-    private Calendar timeEndCalendar;
