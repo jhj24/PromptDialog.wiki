@@ -54,7 +54,7 @@
   </tr>
   
   <tr>
-    <td rowspan="3">多选List</td>
+    <td rowspan="9">多选List</td>
     <td>setSelectedDataList(items: ArrayList<String>)</td>
     <td>多选数据源</td>
   </tr>
