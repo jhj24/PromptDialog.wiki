@@ -1,3 +1,14 @@
+<table>
+  <tr>
+    <td></td>
+    <td>方法</td>
+    <td>属性</td>
+  </tr>
+</tr>
+
+</table>
+
+
 |方法|属性
 |---|--- 
 setDialogBottomSeparate(isSeparate: Boolean)|按钮是否与内容分离
