@@ -4,6 +4,17 @@
     <td>方法</td>
     <td>属性</td>
   </tr>
+ <tr>
+    <td rowspan="3">标题</td>
+    <td>setTitle(title: String)</td>
+    <td>文字</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>setTitleColor(titleColor: Int)</td>
+    <td>颜色</td>
+  </tr>
+
 </tr>
 
 </table>
