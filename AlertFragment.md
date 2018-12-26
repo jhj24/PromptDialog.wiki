@@ -129,4 +129,9 @@
     <td>setBackgroundResource(resource: Int)</td>
     <td>dialog背景</td>
   </tr>
+  <tr>
+    <td>Item</td>
+    <td>setAlertTextSizeItem(float alertTextSizeItem)</td>
+    <td>设置Item字体大小</td>
+  </tr>
 </table>
