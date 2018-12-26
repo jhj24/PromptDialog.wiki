@@ -47,7 +47,7 @@
     <td>取消回调</td>
   </tr>
   <tr>
-    <td rowspan="9">数据源</td>
+    <td rowspan="9">数据</td>
     <td>setPicker(optionsItems: ArrayList<T>)</td>
     <td rowspan="3">非关联数据源</td>
   </tr>
@@ -77,21 +77,46 @@
   <tr>
     <td>setSelectOptions(option1: Int, option2: Int, option3: Int)</td>
   </tr>
+  <tr>
+    <td rowspan="8">滚轮</td>
+    <td>setTextColorCenter(color: Int)</td>
+    <td>分割线之间的文字的颜色</td>
+  </tr>
+  <tr>
+    <td>setTextColorOut(color: Int)</td>
+    <td>分割线之外的文字的颜色</td>
+  </tr>
+  <tr>
+    <td>setOptionsTextGravity(gravity: Int)</td>
+    <td>选项文字Gravity</td>
+  </tr>
+  <tr>
+    <td>setOptionsTextSize(size: Float)</td>
+    <td>选项文字大小</td>
+  </tr>
+  <tr>
+    <td>setLabels(label1: String?, label2: String?, label3: String?)</td>
+    <td>选项单位</td>
+  </tr>
+  <tr>
+    <td>setOnlyCenterLabel(centerLabel: Boolean)</td>
+    <td>是否只显示分割线之间的选项的单位</td>
+  </tr>
+  <tr>
+    <td>setCyclic(cyclic: Boolean)</td>
+    <td>滚轮是否循环滚动</td>
+  </tr>
+  <tr>
+    <td>setShowItemNum(num: Int)</td>
+    <td>设置滚轮显示Item个数</td>
+  </tr>
 </table>
 
 
 setTopBarBackgroundResource(resource: Int)
 setOptionsBackgroundResource(resource: Int)
-setOptionsTextSize(size: Float)
-setOnlyCenterLabel(centerLabel: Boolean)
 setDividerColor(color: Int)
-setTextColorOut(color: Int)
-setTextColorCenter(color: Int)
-setOptionsTextGravity(gravity: Int)
 setDividerType(type: DividerType)
-setShowItemNum(num: Int)
-setLabels(label1: String?, label2: String?, label3: String?)
-setCyclic(cyclic: Boolean)
 setTextXOffset(offset: Int)
 setItemsSpacingRatio(@FloatRange(from = 1.0, to = 2.0) spacingRatio: Float)
 setExtraHeight(height: Int)
