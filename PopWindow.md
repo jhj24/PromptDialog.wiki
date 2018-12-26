@@ -1,3 +1,5 @@
+### Builder构建
+
 <table>
   <tr>
     <td>方法</td>
@@ -36,6 +38,31 @@
     <td>构建PopWindow</td>
   </tr>
 </table>
+
+### PopWindow
+<table>
+  <tr>
+    <td>getHeight()</td>
+    <td>PopWindow高度</td>
+  </tr>
+  <tr>
+    <td>getWidth()</td>
+    <td>PopWindow宽度</td>
+  </tr>
+  <tr>
+    <td>showAsDropDown(view: View)</td>
+    <td>显示View的左下位置</td>
+  </tr>
+  <tr>
+    <td>showAsDropDown(view: View, xOff: Int, yOff: Int)</td>
+    <td>根据偏移量设置显示位置</td>
+  </tr>
+  <tr>
+    <td>setAtLocation(view: View, gravity: Int, x: Int, y: Int)</td>
+    <td>设置弹出位置</td>
+  </tr>
+</table>
+
 
 
 
